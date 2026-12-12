@@ -72,9 +72,10 @@ Lalamove is a Hong Kong-founded on-demand logistics and same-day delivery platfo
 
 Everything profiled for Lalamove is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/lalamove/](https://apis.io/providers/lalamove/)** — or go straight to one of the APIs or properties below.
 
-### APIs (1)
+### APIs (2)
 
 - [Lalamove Delivery API](https://apis.io/apis/lalamove/lalamove-delivery-api/) — The Lalamove Delivery API (v3) is a REST API for on-demand and scheduled courier delivery. Partners request a quotation for a route of stops, place an order…
+- [Lalamove API](https://apis.io/apis/lalamove/lalamove-api/) — Lalamove API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-10); not the provider's own document.
 
 ### Published properties
 
@@ -91,6 +92,29 @@ Event-driven and webhook contracts.
 Model Context Protocol servers that expose the API to agents.
 
 - [lalamove](https://apis.io/servers/lalamove/lalamove/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetV3OrdersIdResponse](https://apis.io/schemas/lalamove/lalamove-get-v3-orders-id-response/)
+- [GetV3OrdersOrderidDriversDriveridResponse](https://apis.io/schemas/lalamove/lalamove-get-v3-orders-orderid-drivers-driverid-response/)
+- [PatchV3OrdersOrderidResponse](https://apis.io/schemas/lalamove/lalamove-patch-v3-orders-orderid-response/)
+- [PostV3OrdersResponse](https://apis.io/schemas/lalamove/lalamove-post-v3-orders-response/)
+- [PostV3QuotationsRequest](https://apis.io/schemas/lalamove/lalamove-post-v3-quotations-request/)
+- [PostV3QuotationsResponse](https://apis.io/schemas/lalamove/lalamove-post-v3-quotations-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Lalamove Context](https://apis.io/jsonld/lalamove/lalamove-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Lalamove API Rules](https://apis.io/rules/lalamove/lalamove-rules/)
 
 #### Security (2)
 
@@ -116,18 +140,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.4** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
 | Contract quality | 39.0 |
 | Contract governance | 4.5 |
-| Operational transparency | 42.1 |
+| Operational transparency | 40.5 |
 | Developer ergonomics | 73.2 |
-| Access clarity | 21.1 |
+| Access clarity | 29.8 |
 
-**Agent readiness 23.6** — agent-aware
+**Agent readiness 23.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -140,7 +164,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | documented (partial credit) |
 | OpenAPI Examples | — |
 | Rate Limit Signal | — |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
@@ -152,8 +176,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/lalamove/](https://apis.io/providers/lalamove/).
 

@@ -123,6 +123,12 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Lalamove Authentication](https://apis.io/security/lalamove/lalamove-authentication/)
 - [Lalamove Domain Security](https://apis.io/security/lalamove/lalamove-domain-security/)
 
+#### Rate limits (1)
+
+Published request limits.
+
+- [Lalamove Rate Limits](https://apis.io/rate-limits/lalamove/lalamove-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
